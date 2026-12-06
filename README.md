@@ -9,6 +9,7 @@ pages:
 | **Upgraded to 4K** | `cc-4k-upgraded` | Every title CheapCharts lists as upgraded to 4K, most recent upgrade first |
 | **Upgraded: Last 30 Days** | `cc-4k-upgraded-30d` | Only the upgrades from the last 30 days |
 | **Upgraded in 2026** | `cc-4k-upgraded-2026` | Upgrades from 2026 only, most recent first |
+| **Upgraded to 4K (UK)**, **Last 30 Days (UK)**, **Upgraded in 2026 (UK)** | `cc-4k-upgraded-gb`, `-gb-30d`, `-gb-2026` | The same three upgrade lists for the UK Apple TV store, which has its own upgrade dates |
 | **Just Released** | `cc-4k-new` | 4K movies by release date, newest first |
 
 Only 2026 is published as a per-year catalog. Other years are switched on by listing them in

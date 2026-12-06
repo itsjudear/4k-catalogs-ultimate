@@ -20,6 +20,9 @@ docs/catalog/movie/cc-4k-movies.json   # catalog: "Movies in 4K"
 docs/catalog/movie/cc-4k-upgraded.json # catalog: "Upgraded to 4K" (full list, newest upgrade first)
 docs/catalog/movie/cc-4k-upgraded-30d.json   # catalog: "Upgraded: Last 30 Days"
 docs/catalog/movie/cc-4k-upgraded-YYYY.json  # catalog: "Upgraded in 2026" (only years in YEAR_CATALOGS)
+docs/catalog/movie/cc-4k-upgraded-gb.json      # UK twin: "Upgraded to 4K (UK)"
+docs/catalog/movie/cc-4k-upgraded-gb-30d.json  # UK twin: "Upgraded: Last 30 Days (UK)"
+docs/catalog/movie/cc-4k-upgraded-gb-YYYY.json # UK twin: "Upgraded in 2026 (UK)" (same YEAR_CATALOGS)
 docs/catalog/movie/cc-4k-new.json      # catalog: "Just Released"
 .github/workflows/update-catalog.yml   # daily rebuild, 06:00 UTC
 ```
@@ -30,6 +33,16 @@ gets no file and no manifest entry, and its stale file is deleted on the next up
 build. **Nothing rolls over automatically**: in January, add 2027 to the tuple. Re-adding an
 older year is the same one-line edit. The dated entries are discovered from disk when the
 manifest is written, restricted to those years.
+
+**Two storefronts.** Apple rolls 4K out per country, so the upgrade list and its dates differ
+by region (Jack Ryan is 2026-11-20 in the US, 11-21 in the UK; Punch-Drunk Love is UK-only,
+11-26). `REGIONS` in `build_catalog.py` drives this: `us` (the original catalogs, unchanged)
+and `gb` (a "(UK)" twin of each upgrade catalog, ids prefixed `cc-4k-upgraded-gb`). Only the
+upgrade family is duplicated; *Movies in 4K* and *Just Released* stay US. The UK family has no
+Deals fallback: if its fetch fails the existing UK files stay and the run prints a warning.
+The user is UK-based, which is why UK was added; a missing title is usually a region
+mismatch, so check `country` before suspecting the data. Add another region by appending to
+`REGIONS`.
 
 Everything in `docs/` is **generated**. Never hand-edit it — change `build_catalog.py`
 and re-run.
@@ -132,7 +145,8 @@ should run the full config.
 
 `CC_CATALOGS` only filters which catalogs get *rebuilt*. Unselected ones are left on disk
 untouched and still counted, so a partial run can't produce a broken manifest.
-`cc-4k-upgraded` is a family: selecting it rebuilds the main, 30-day and per-year files together.
+`cc-4k-upgraded` is a family: selecting it rebuilds the main, 30-day and per-year files together
+(US only). The UK family is selected separately with `CC_CATALOGS=cc-4k-upgraded-gb`.
 
 To test the fallback without hurting the repo, copy `build_catalog.py` and `docs/` to a
 scratch folder, point `OFFERLIST` at a dead port, and run there.

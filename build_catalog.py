@@ -72,9 +72,17 @@ REQUEST_DELAY = 1.0   # seconds between calls; the endpoint returns 429 if pushe
 MIN_TITLES = 150      # sanity floor - below this we assume the API is broken
 
 UPGRADED_ID = "cc-4k-upgraded"
+UPGRADED_GB_ID = "cc-4k-upgraded-gb"
+# Apple rolls 4K out per storefront, so each region has its own upgrade list and dates.
+# Every region gets the same family: full list, Last 30 Days, and the YEAR_CATALOGS years.
+# `label` is appended to the catalog names so the two regions can be told apart in Nuvio.
+REGIONS = [
+    {"country": "us", "id": UPGRADED_ID,    "label": ""},
+    {"country": "gb", "id": UPGRADED_GB_ID, "label": " (UK)"},
+]
 PAGE_SIZE = 50        # OfferList caps a page at 50 rows
 MAX_PAGES = 100       # hard stop; ~1,900 rows exist today, so 5,000 is far beyond the end
-UPGRADED_MIN = 1000   # floor for the full upgrade list (~1,870 today); below = endpoint broken
+UPGRADED_MIN = 1000   # floor per region's full upgrade list (US ~1,870, UK ~1,470 today); below = endpoint broken
 YEAR_CATALOGS = (2026,)   # per-year "Upgraded in YYYY" catalogs to publish; add a year here to bring it back
 RECENT_DAYS = 30      # window for the "Last 30 Days" catalog
 
@@ -188,11 +196,11 @@ def to_meta(item):
     return meta
 
 
-def fetch_upgraded_page(offset, attempts=5):
+def fetch_upgraded_page(offset, country="us", attempts=5):
     """One OfferList page of the 4K-upgrades list, with backoff on 429/5xx/network errors."""
     params = urllib.parse.urlencode({
         "store": "itunes",
-        "country": "us",
+        "country": country,
         "itemType": "buymovies",
         "listType": "4KUpgraded",
         "sort": "turned4K",
@@ -228,15 +236,15 @@ def fetch_upgraded_page(offset, attempts=5):
     return []
 
 
-def collect_upgraded():
-    """Page the whole 4KUpgraded list. Returns rows newest-upgrade-first.
+def collect_upgraded(country="us"):
+    """Page the whole 4KUpgraded list for one storefront. Returns rows newest-upgrade-first.
 
     Raises RuntimeError (not SystemExit) on any problem so the caller can fall back:
     a truncated list would silently drop the oldest years, so partial = failure.
     """
     rows, seen = [], set()
     for page in range(MAX_PAGES):
-        items = fetch_upgraded_page(page * PAGE_SIZE)
+        items = fetch_upgraded_page(page * PAGE_SIZE, country)
         if not items:
             break
         for item in items:
@@ -260,61 +268,66 @@ def collect_upgraded():
     return rows
 
 
-def group_upgraded(rows):
+def group_upgraded(rows, base_id=UPGRADED_ID):
     """Split rows into {catalog_id: rows}: Last 30 Days plus one bucket per year in YEAR_CATALOGS."""
     cutoff = (datetime.now(timezone.utc).date() - timedelta(days=RECENT_DAYS)).isoformat()
-    groups = {f"{UPGRADED_ID}-30d": []}
+    groups = {f"{base_id}-30d": []}
     for row in rows:
         stamp = row.get("turned4K") or ""
         if not stamp[:4].isdigit():
             continue                      # undated rows stay in the main catalog only
         if stamp[:10] >= cutoff:
-            groups[f"{UPGRADED_ID}-30d"].append(row)
+            groups[f"{base_id}-30d"].append(row)
         if int(stamp[:4]) in YEAR_CATALOGS:
-            groups.setdefault(f"{UPGRADED_ID}-{stamp[:4]}", []).append(row)
+            groups.setdefault(f"{base_id}-{stamp[:4]}", []).append(row)
     return groups
 
 
-def build_upgraded_family():
-    """Rebuild 'Upgraded to 4K' plus its dated catalogs from the 4KUpgraded list."""
-    rows = collect_upgraded()
+def build_upgraded_family(region=REGIONS[0]):
+    """Rebuild one region's 'Upgraded to 4K' plus its dated catalogs from the 4KUpgraded list."""
+    base_id = region["id"]
+    rows = collect_upgraded(region["country"])
     folder = OUT / "catalog" / "movie"
 
     metas = [to_meta(r) for r in rows]
-    (folder / f"{UPGRADED_ID}.json").write_text(json.dumps({"metas": metas}, indent=2))
-    print(f"  -> {len(metas)} titles ({UPGRADED_ID})")
+    (folder / f"{base_id}.json").write_text(json.dumps({"metas": metas}, indent=2))
+    print(f"  -> {len(metas)} titles ({base_id})")
 
-    groups = group_upgraded(rows)
+    groups = group_upgraded(rows, base_id)
     for cid, grows in groups.items():
         (folder / f"{cid}.json").write_text(
             json.dumps({"metas": [to_meta(r) for r in grows]}, indent=2))
         print(f"  -> {len(grows):4} titles ({cid})")
 
     # Drop year files that are no longer wanted (or have no titles), so the manifest can't list them.
-    for path in folder.glob(f"{UPGRADED_ID}-[0-9][0-9][0-9][0-9].json"):
+    for path in folder.glob(f"{base_id}-[0-9][0-9][0-9][0-9].json"):
         if path.stem not in groups:
             path.unlink()
             print(f"  (removed stale {path.name})")
     return len(metas)
 
 
-def dated_catalog_specs():
-    """Manifest entries for the dated upgrade catalogs, discovered from what is on disk.
+def dated_catalog_specs(region=REGIONS[0]):
+    """Manifest entries for one region's upgrade catalogs, discovered from what is on disk.
 
-    Reading disk (not the current run) keeps the manifest correct on partial runs
-    and when the fallback path leaves the dated files untouched.
+    Includes the region's full list when its file exists (the US one is declared in CATALOGS
+    instead, so it is skipped here). Reading disk, not the current run, keeps the manifest
+    correct on partial runs and when a failed fetch leaves the files untouched.
     """
+    base_id, label = region["id"], region["label"]
     folder = OUT / "catalog" / "movie"
     specs = []
-    if (folder / f"{UPGRADED_ID}-30d.json").exists():
-        specs.append({"id": f"{UPGRADED_ID}-30d", "name": "Upgraded: Last 30 Days"})
+    if base_id != UPGRADED_ID and (folder / f"{base_id}.json").exists():
+        specs.append({"id": base_id, "name": f"Upgraded to 4K{label}"})
+    if (folder / f"{base_id}-30d.json").exists():
+        specs.append({"id": f"{base_id}-30d", "name": f"Upgraded: Last 30 Days{label}"})
     years = sorted(
         (int(p.stem.rsplit("-", 1)[1])
-         for p in folder.glob(f"{UPGRADED_ID}-[0-9][0-9][0-9][0-9].json")
+         for p in folder.glob(f"{base_id}-[0-9][0-9][0-9][0-9].json")
          if int(p.stem.rsplit("-", 1)[1]) in YEAR_CATALOGS),
         reverse=True,
     )
-    specs += [{"id": f"{UPGRADED_ID}-{y}", "name": f"Upgraded in {y}"} for y in years]
+    specs += [{"id": f"{base_id}-{y}", "name": f"Upgraded in {y}{label}"} for y in years]
     return specs
 
 
@@ -361,10 +374,25 @@ def main():
         path.write_text(json.dumps({"metas": metas}, indent=2))
         print(f"  -> {len(metas)} titles")
 
+    # Extra storefronts. No Deals fallback here: if the fetch fails the region's existing
+    # files stay as they were (and stay in the manifest) and the run warns.
+    for region in REGIONS[1:]:
+        if BUILD_ONLY is not None and region["id"] not in BUILD_ONLY:
+            continue
+        print(f"\nBuilding 'Upgraded to 4K{region['label']}' (iTunes {region['country'].upper()}, 4K)...")
+        try:
+            counts[region["id"]] = build_upgraded_family(region)
+        except Exception as exc:
+            print(f"::warning::{region['country'].upper()} 4KUpgraded list failed ({exc}); "
+                  "keeping the existing files for that region")
+
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
-    # Dated upgrade catalogs sit directly after "Upgraded to 4K" in the manifest.
-    dated = dated_catalog_specs()
+    # Each region's upgrade catalogs sit after "Upgraded to 4K" (US) in the manifest,
+    # ahead of "Just Released".
+    dated = []
+    for region in REGIONS:
+        dated += dated_catalog_specs(region)
     catalogs = []
     for s in CATALOGS:
         catalogs.append({"type": "movie", "id": s["id"], "name": s["name"]})
@@ -377,7 +405,7 @@ def main():
         "name": "iTunes 4K",
         "description": (
             "4K movies on the Apple TV / iTunes US store, and those recently "
-            "upgraded to 4K. Data from CheapCharts. "
+            "upgraded to 4K (US and UK). Data from CheapCharts. "
             f"Last updated {stamp} ("
             + ", ".join(f"{v} {k}" for k, v in counts.items()) + ")."
         ),
