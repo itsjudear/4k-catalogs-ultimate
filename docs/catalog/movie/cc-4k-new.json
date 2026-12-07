@@ -1,6 +1,19 @@
 {
   "metas": [
     {
+      "id": "tt14371256",
+      "type": "movie",
+      "name": "Klara and the Sun",
+      "poster": "https://images.metahub.space/poster/medium/tt14371256/img",
+      "background": "https://images.metahub.space/background/medium/tt14371256/img",
+      "logo": "https://images.metahub.space/logo/medium/tt14371256/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
       "id": "tt38258118",
       "type": "movie",
       "name": "Best Pancakes in the County",
@@ -2484,19 +2497,6 @@
       ]
     },
     {
-      "id": "tt18362444",
-      "type": "movie",
-      "name": "The Year of the Dog",
-      "poster": "https://images.metahub.space/poster/medium/tt18362444/img",
-      "background": "https://images.metahub.space/background/medium/tt18362444/img",
-      "logo": "https://images.metahub.space/logo/medium/tt18362444/img",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
       "id": "tt32612507",
       "type": "movie",
       "name": "Lee Cronin's The Mummy",
@@ -3441,6 +3441,19 @@
       "logo": "https://images.metahub.space/logo/medium/tt3513498/img",
       "posterShape": "poster",
       "releaseInfo": "2019",
+      "genres": [
+        "Kids & Family"
+      ]
+    },
+    {
+      "id": "tt2709692",
+      "type": "movie",
+      "name": "Illumination Presents: Dr. Seuss' The Grinch",
+      "poster": "https://images.metahub.space/poster/medium/tt2709692/img",
+      "background": "https://images.metahub.space/background/medium/tt2709692/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2709692/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
       "genres": [
         "Kids & Family"
       ]
