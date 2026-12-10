@@ -1,6 +1,32 @@
 {
   "metas": [
     {
+      "id": "tt0120877",
+      "type": "movie",
+      "name": "John Carpenter's Vampires",
+      "poster": "https://images.metahub.space/poster/medium/tt0120877/img",
+      "background": "https://images.metahub.space/background/medium/tt0120877/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0120877/img",
+      "posterShape": "poster",
+      "releaseInfo": "1998",
+      "genres": [
+        "Horror"
+      ]
+    },
+    {
+      "id": "tt0036723",
+      "type": "movie",
+      "name": "Cover Girl",
+      "poster": "https://images.metahub.space/poster/medium/tt0036723/img",
+      "background": "https://images.metahub.space/background/medium/tt0036723/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0036723/img",
+      "posterShape": "poster",
+      "releaseInfo": "1944",
+      "genres": [
+        "Comedy"
+      ]
+    },
+    {
       "id": "tt0228333",
       "type": "movie",
       "name": "John Carpenter's Ghosts of Mars",
@@ -128,19 +154,6 @@
       "releaseInfo": "2005",
       "genres": [
         "Drama"
-      ]
-    },
-    {
-      "id": "tt8420442",
-      "type": "movie",
-      "name": "American Chaos",
-      "poster": "https://images.metahub.space/poster/medium/tt8420442/img",
-      "background": "https://images.metahub.space/background/medium/tt8420442/img",
-      "logo": "https://images.metahub.space/logo/medium/tt8420442/img",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "genres": [
-        "Documentary"
       ]
     }
   ]
