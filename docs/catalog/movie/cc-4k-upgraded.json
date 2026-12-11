@@ -1,6 +1,19 @@
 {
   "metas": [
     {
+      "id": "tt6020800",
+      "type": "movie",
+      "name": "Gold",
+      "poster": "https://images.metahub.space/poster/medium/tt6020800/img",
+      "background": "https://images.metahub.space/background/medium/tt6020800/img",
+      "logo": "https://images.metahub.space/logo/medium/tt6020800/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "genres": [
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt0120877",
       "type": "movie",
       "name": "John Carpenter's Vampires",
