@@ -1,71 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt0114694",
-      "type": "movie",
-      "name": "Tommy Boy",
-      "poster": "https://images.metahub.space/poster/medium/tt0114694/img",
-      "background": "https://images.metahub.space/background/medium/tt0114694/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0114694/img",
-      "posterShape": "poster",
-      "releaseInfo": "1999",
-      "genres": [
-        "Comedy"
-      ]
-    },
-    {
-      "id": "tt0107211",
-      "type": "movie",
-      "name": "Indecent Proposal",
-      "poster": "https://images.metahub.space/poster/medium/tt0107211/img",
-      "background": "https://images.metahub.space/background/medium/tt0107211/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0107211/img",
-      "posterShape": "poster",
-      "releaseInfo": "1993",
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt0105793",
-      "type": "movie",
-      "name": "Wayne's World",
-      "poster": "https://images.metahub.space/poster/medium/tt0105793/img",
-      "background": "https://images.metahub.space/background/medium/tt0105793/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0105793/img",
-      "posterShape": "poster",
-      "releaseInfo": "2001",
-      "genres": [
-        "Comedy"
-      ]
-    },
-    {
-      "id": "tt0816692",
-      "type": "movie",
-      "name": "Interstellar",
-      "poster": "https://images.metahub.space/poster/medium/tt0816692/img",
-      "background": "https://images.metahub.space/background/medium/tt0816692/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0816692/img",
-      "posterShape": "poster",
-      "releaseInfo": "2014",
-      "genres": [
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt0112697",
-      "type": "movie",
-      "name": "Clueless",
-      "poster": "https://images.metahub.space/poster/medium/tt0112697/img",
-      "background": "https://images.metahub.space/background/medium/tt0112697/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0112697/img",
-      "posterShape": "poster",
-      "releaseInfo": "1995",
-      "genres": [
-        "Comedy"
-      ]
-    },
-    {
       "id": "tt22084616",
       "type": "movie",
       "name": "Spider-Man: Brand New Day",
@@ -76,45 +11,6 @@
       "releaseInfo": "2026",
       "genres": [
         "Action & Adventure"
-      ]
-    },
-    {
-      "id": "tt0099653",
-      "type": "movie",
-      "name": "Ghost",
-      "poster": "https://images.metahub.space/poster/medium/tt0099653/img",
-      "background": "https://images.metahub.space/background/medium/tt0099653/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0099653/img",
-      "posterShape": "poster",
-      "releaseInfo": "1990",
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
-      "id": "tt0177789",
-      "type": "movie",
-      "name": "Galaxy Quest",
-      "poster": "https://images.metahub.space/poster/medium/tt0177789/img",
-      "background": "https://images.metahub.space/background/medium/tt0177789/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0177789/img",
-      "posterShape": "poster",
-      "releaseInfo": "1999",
-      "genres": [
-        "Action & Adventure"
-      ]
-    },
-    {
-      "id": "tt0120382",
-      "type": "movie",
-      "name": "The Truman Show",
-      "poster": "https://images.metahub.space/poster/medium/tt0120382/img",
-      "background": "https://images.metahub.space/background/medium/tt0120382/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0120382/img",
-      "posterShape": "poster",
-      "releaseInfo": "1999",
-      "genres": [
-        "Drama"
       ]
     },
     {
@@ -131,68 +27,16 @@
       ]
     },
     {
-      "id": "tt1462764",
+      "id": "tt12042730",
       "type": "movie",
-      "name": "Indiana Jones and the Dial of Destiny",
-      "poster": "https://images.metahub.space/poster/medium/tt1462764/img",
-      "background": "https://images.metahub.space/background/medium/tt1462764/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1462764/img",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "genres": [
-        "Action & Adventure"
-      ]
-    },
-    {
-      "id": "tt0105695",
-      "type": "movie",
-      "name": "Unforgiven",
-      "poster": "https://images.metahub.space/poster/medium/tt0105695/img",
-      "background": "https://images.metahub.space/background/medium/tt0105695/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0105695/img",
-      "posterShape": "poster",
-      "releaseInfo": "1993",
-      "genres": [
-        "Western"
-      ]
-    },
-    {
-      "id": "tt0062622",
-      "type": "movie",
-      "name": "2001: A Space Odyssey",
-      "poster": "https://images.metahub.space/poster/medium/tt0062622/img",
-      "background": "https://images.metahub.space/background/medium/tt0062622/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0062622/img",
-      "posterShape": "poster",
-      "releaseInfo": "1968",
-      "genres": [
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt26657236",
-      "type": "movie",
-      "name": "Backrooms",
-      "poster": "https://images.metahub.space/poster/medium/tt26657236/img",
-      "background": "https://images.metahub.space/background/medium/tt26657236/img",
-      "logo": "https://images.metahub.space/logo/medium/tt26657236/img",
+      "name": "Project Hail Mary",
+      "poster": "https://images.metahub.space/poster/medium/tt12042730/img",
+      "background": "https://images.metahub.space/background/medium/tt12042730/img",
+      "logo": "https://images.metahub.space/logo/medium/tt12042730/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
       "genres": [
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt27403986",
-      "type": "movie",
-      "name": "Juror #2",
-      "poster": "https://images.metahub.space/poster/medium/tt27403986/img",
-      "background": "https://images.metahub.space/background/medium/tt27403986/img",
-      "logo": "https://images.metahub.space/logo/medium/tt27403986/img",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "genres": [
-        "Thriller"
+        "Action & Adventure"
       ]
     },
     {
@@ -209,29 +53,16 @@
       ]
     },
     {
-      "id": "tt0099785",
+      "id": "tt0105695",
       "type": "movie",
-      "name": "Home Alone",
-      "poster": "https://images.metahub.space/poster/medium/tt0099785/img",
-      "background": "https://images.metahub.space/background/medium/tt0099785/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0099785/img",
+      "name": "Unforgiven",
+      "poster": "https://images.metahub.space/poster/medium/tt0105695/img",
+      "background": "https://images.metahub.space/background/medium/tt0105695/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0105695/img",
       "posterShape": "poster",
-      "releaseInfo": "1990",
+      "releaseInfo": "1993",
       "genres": [
-        "Comedy"
-      ]
-    },
-    {
-      "id": "tt6019206",
-      "type": "movie",
-      "name": "Kill Bill: The Whole Bloody Affair",
-      "poster": "https://images.metahub.space/poster/medium/tt6019206/img",
-      "background": "https://images.metahub.space/background/medium/tt6019206/img",
-      "logo": "https://images.metahub.space/logo/medium/tt6019206/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action & Adventure"
+        "Western"
       ]
     },
     {
@@ -442,6 +273,110 @@
       ]
     },
     {
+      "id": "tt0082176",
+      "type": "movie",
+      "name": "Christiane F.",
+      "poster": "https://images.metahub.space/poster/medium/tt0082176/img",
+      "background": "https://images.metahub.space/background/medium/tt0082176/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0082176/img",
+      "posterShape": "poster",
+      "releaseInfo": "1981",
+      "genres": [
+        "Foreign"
+      ]
+    },
+    {
+      "id": "tt21285562",
+      "type": "movie",
+      "name": "The Dog Stars",
+      "poster": "https://images.metahub.space/poster/medium/tt21285562/img",
+      "background": "https://images.metahub.space/background/medium/tt21285562/img",
+      "logo": "https://images.metahub.space/logo/medium/tt21285562/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt27419420",
+      "type": "movie",
+      "name": "Street Fighter",
+      "poster": "https://images.metahub.space/poster/medium/tt27419420/img",
+      "background": "https://images.metahub.space/background/medium/tt27419420/img",
+      "logo": "https://images.metahub.space/logo/medium/tt27419420/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action & Adventure"
+      ]
+    },
+    {
+      "id": "tt27733119",
+      "type": "movie",
+      "name": "Dreamquil",
+      "poster": "https://images.metahub.space/poster/medium/tt27733119/img",
+      "background": "https://images.metahub.space/background/medium/tt27733119/img",
+      "logo": "https://images.metahub.space/logo/medium/tt27733119/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "genres": [
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt9601292",
+      "type": "movie",
+      "name": "The Fix (2026)",
+      "poster": "https://images.metahub.space/poster/medium/tt9601292/img",
+      "background": "https://images.metahub.space/background/medium/tt9601292/img",
+      "logo": "https://images.metahub.space/logo/medium/tt9601292/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action & Adventure"
+      ]
+    },
+    {
+      "id": "tt31349844",
+      "type": "movie",
+      "name": "Runner",
+      "poster": "https://images.metahub.space/poster/medium/tt31349844/img",
+      "background": "https://images.metahub.space/background/medium/tt31349844/img",
+      "logo": "https://images.metahub.space/logo/medium/tt31349844/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action & Adventure"
+      ]
+    },
+    {
+      "id": "tt27739255",
+      "type": "movie",
+      "name": "Charlie Harper",
+      "poster": "https://images.metahub.space/poster/medium/tt27739255/img",
+      "background": "https://images.metahub.space/background/medium/tt27739255/img",
+      "logo": "https://images.metahub.space/logo/medium/tt27739255/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "genres": [
+        "Romance"
+      ]
+    },
+    {
+      "id": "tt13173962",
+      "type": "movie",
+      "name": "Orion",
+      "poster": "https://images.metahub.space/poster/medium/tt13173962/img",
+      "background": "https://images.metahub.space/background/medium/tt13173962/img",
+      "logo": "https://images.metahub.space/logo/medium/tt13173962/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "genres": [
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
       "id": "tt32542065",
       "type": "movie",
       "name": "Moses the Black",
@@ -556,19 +491,6 @@
       "releaseInfo": "2026",
       "genres": [
         "Horror"
-      ]
-    },
-    {
-      "id": "tt27739255",
-      "type": "movie",
-      "name": "Charlie Harper",
-      "poster": "https://images.metahub.space/poster/medium/tt27739255/img",
-      "background": "https://images.metahub.space/background/medium/tt27739255/img",
-      "logo": "https://images.metahub.space/logo/medium/tt27739255/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "genres": [
-        "Romance"
       ]
     },
     {
@@ -881,6 +803,19 @@
       "releaseInfo": "1988",
       "genres": [
         "Comedy"
+      ]
+    },
+    {
+      "id": "tt1462764",
+      "type": "movie",
+      "name": "Indiana Jones and the Dial of Destiny",
+      "poster": "https://images.metahub.space/poster/medium/tt1462764/img",
+      "background": "https://images.metahub.space/background/medium/tt1462764/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1462764/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "genres": [
+        "Action & Adventure"
       ]
     },
     {
@@ -1323,45 +1258,6 @@
       "releaseInfo": "2025",
       "genres": [
         "Comedy"
-      ]
-    },
-    {
-      "id": "tt27419420",
-      "type": "movie",
-      "name": "Street Fighter",
-      "poster": "https://images.metahub.space/poster/medium/tt27419420/img",
-      "background": "https://images.metahub.space/background/medium/tt27419420/img",
-      "logo": "https://images.metahub.space/logo/medium/tt27419420/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action & Adventure"
-      ]
-    },
-    {
-      "id": "tt9601292",
-      "type": "movie",
-      "name": "The Fix (2026)",
-      "poster": "https://images.metahub.space/poster/medium/tt9601292/img",
-      "background": "https://images.metahub.space/background/medium/tt9601292/img",
-      "logo": "https://images.metahub.space/logo/medium/tt9601292/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action & Adventure"
-      ]
-    },
-    {
-      "id": "tt31349844",
-      "type": "movie",
-      "name": "Runner",
-      "poster": "https://images.metahub.space/poster/medium/tt31349844/img",
-      "background": "https://images.metahub.space/background/medium/tt31349844/img",
-      "logo": "https://images.metahub.space/logo/medium/tt31349844/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action & Adventure"
       ]
     },
     {
@@ -2470,6 +2366,58 @@
       ]
     },
     {
+      "id": "tt19896510",
+      "type": "movie",
+      "name": "K-Pops!",
+      "poster": "https://images.metahub.space/poster/medium/tt19896510/img",
+      "background": "https://images.metahub.space/background/medium/tt19896510/img",
+      "logo": "https://images.metahub.space/logo/medium/tt19896510/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy"
+      ]
+    },
+    {
+      "id": "tt8879928",
+      "type": "movie",
+      "name": "Cold Storage",
+      "poster": "https://images.metahub.space/poster/medium/tt8879928/img",
+      "background": "https://images.metahub.space/background/medium/tt8879928/img",
+      "logo": "https://images.metahub.space/logo/medium/tt8879928/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy"
+      ]
+    },
+    {
+      "id": "tt35524793",
+      "type": "movie",
+      "name": "The Moment",
+      "poster": "https://images.metahub.space/poster/medium/tt35524793/img",
+      "background": "https://images.metahub.space/background/medium/tt35524793/img",
+      "logo": "https://images.metahub.space/logo/medium/tt35524793/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy"
+      ]
+    },
+    {
+      "id": "tt28083456",
+      "type": "movie",
+      "name": "Is This Thing On?",
+      "poster": "https://images.metahub.space/poster/medium/tt28083456/img",
+      "background": "https://images.metahub.space/background/medium/tt28083456/img",
+      "logo": "https://images.metahub.space/logo/medium/tt28083456/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "genres": [
+        "Comedy"
+      ]
+    },
+    {
       "id": "tt10366460",
       "type": "movie",
       "name": "Coda",
@@ -3198,19 +3146,6 @@
       ]
     },
     {
-      "id": "tt14456350",
-      "type": "movie",
-      "name": "About Fate",
-      "poster": "https://images.metahub.space/poster/medium/tt14456350/img",
-      "background": "https://images.metahub.space/background/medium/tt14456350/img",
-      "logo": "https://images.metahub.space/logo/medium/tt14456350/img",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "genres": [
-        "Comedy"
-      ]
-    },
-    {
       "id": "tt8323668",
       "type": "movie",
       "name": "Jerry & Marge Go Large",
@@ -3219,6 +3154,19 @@
       "logo": "https://images.metahub.space/logo/medium/tt8323668/img",
       "posterShape": "poster",
       "releaseInfo": "2022",
+      "genres": [
+        "Comedy"
+      ]
+    },
+    {
+      "id": "tt0088794",
+      "type": "movie",
+      "name": "Better Off Dead",
+      "poster": "https://images.metahub.space/poster/medium/tt0088794/img",
+      "background": "https://images.metahub.space/background/medium/tt0088794/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0088794/img",
+      "posterShape": "poster",
+      "releaseInfo": "1985",
       "genres": [
         "Comedy"
       ]
@@ -4363,6 +4311,32 @@
       "logo": "https://images.metahub.space/logo/medium/tt23002208/img",
       "posterShape": "poster",
       "releaseInfo": "2024",
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt31851518",
+      "type": "movie",
+      "name": "The Choral",
+      "poster": "https://images.metahub.space/poster/medium/tt31851518/img",
+      "background": "https://images.metahub.space/background/medium/tt31851518/img",
+      "logo": "https://images.metahub.space/logo/medium/tt31851518/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt0080678",
+      "type": "movie",
+      "name": "The Elephant Man",
+      "poster": "https://images.metahub.space/poster/medium/tt0080678/img",
+      "background": "https://images.metahub.space/background/medium/tt0080678/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0080678/img",
+      "posterShape": "poster",
+      "releaseInfo": "1980",
       "genres": [
         "Drama"
       ]
@@ -6370,19 +6344,6 @@
       ]
     },
     {
-      "id": "tt8623904",
-      "type": "movie",
-      "name": "Last Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt8623904/img",
-      "background": "https://images.metahub.space/background/medium/tt8623904/img",
-      "logo": "https://images.metahub.space/logo/medium/tt8623904/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "genres": [
-        "Romance"
-      ]
-    },
-    {
       "id": "tt1099212",
       "type": "movie",
       "name": "Twilight",
@@ -6560,19 +6521,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt0076263/img",
       "posterShape": "poster",
       "releaseInfo": "1979",
-      "genres": [
-        "Independent"
-      ]
-    },
-    {
-      "id": "tt14849194",
-      "type": "movie",
-      "name": "The Holdovers",
-      "poster": "https://images.metahub.space/poster/medium/tt14849194/img",
-      "background": "https://images.metahub.space/background/medium/tt14849194/img",
-      "logo": "https://images.metahub.space/logo/medium/tt14849194/img",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
       "genres": [
         "Independent"
       ]
@@ -7618,32 +7566,6 @@
       ]
     },
     {
-      "id": "tt27733119",
-      "type": "movie",
-      "name": "Dreamquil",
-      "poster": "https://images.metahub.space/poster/medium/tt27733119/img",
-      "background": "https://images.metahub.space/background/medium/tt27733119/img",
-      "logo": "https://images.metahub.space/logo/medium/tt27733119/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "genres": [
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt13173962",
-      "type": "movie",
-      "name": "Orion",
-      "poster": "https://images.metahub.space/poster/medium/tt13173962/img",
-      "background": "https://images.metahub.space/background/medium/tt13173962/img",
-      "logo": "https://images.metahub.space/logo/medium/tt13173962/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "genres": [
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
       "id": "tt14119302",
       "type": "movie",
       "name": "Hot Spot (2026)",
@@ -7689,6 +7611,19 @@
       "poster": "https://images.metahub.space/poster/medium/tt15047880/img",
       "background": "https://images.metahub.space/background/medium/tt15047880/img",
       "logo": "https://images.metahub.space/logo/medium/tt15047880/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "genres": [
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt26657236",
+      "type": "movie",
+      "name": "Backrooms",
+      "poster": "https://images.metahub.space/poster/medium/tt26657236/img",
+      "background": "https://images.metahub.space/background/medium/tt26657236/img",
+      "logo": "https://images.metahub.space/logo/medium/tt26657236/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
       "genres": [
@@ -8281,6 +8216,19 @@
       ]
     },
     {
+      "id": "tt0816692",
+      "type": "movie",
+      "name": "Interstellar",
+      "poster": "https://images.metahub.space/poster/medium/tt0816692/img",
+      "background": "https://images.metahub.space/background/medium/tt0816692/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0816692/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "genres": [
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
       "id": "tt0120647",
       "type": "movie",
       "name": "Deep Impact",
@@ -8489,6 +8437,19 @@
       ]
     },
     {
+      "id": "tt0062622",
+      "type": "movie",
+      "name": "2001: A Space Odyssey",
+      "poster": "https://images.metahub.space/poster/medium/tt0062622/img",
+      "background": "https://images.metahub.space/background/medium/tt0062622/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0062622/img",
+      "posterShape": "poster",
+      "releaseInfo": "1968",
+      "genres": [
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
       "id": "tt0115571",
       "type": "movie",
       "name": "The Arrival",
@@ -8603,19 +8564,6 @@
       "releaseInfo": "1985",
       "genres": [
         "Sports"
-      ]
-    },
-    {
-      "id": "tt21285562",
-      "type": "movie",
-      "name": "The Dog Stars",
-      "poster": "https://images.metahub.space/poster/medium/tt21285562/img",
-      "background": "https://images.metahub.space/background/medium/tt21285562/img",
-      "logo": "https://images.metahub.space/logo/medium/tt21285562/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller"
       ]
     },
     {
@@ -9022,6 +8970,19 @@
       ]
     },
     {
+      "id": "tt27986457",
+      "type": "movie",
+      "name": "She Rides Shotgun",
+      "poster": "https://images.metahub.space/poster/medium/tt27986457/img",
+      "background": "https://images.metahub.space/background/medium/tt27986457/img",
+      "logo": "https://images.metahub.space/logo/medium/tt27986457/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "genres": [
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt27813235",
       "type": "movie",
       "name": "The Surfer",
@@ -9067,19 +9028,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt29474633/img",
       "background": "https://images.metahub.space/background/medium/tt29474633/img",
       "logo": "https://images.metahub.space/logo/medium/tt29474633/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "genres": [
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt27986457",
-      "type": "movie",
-      "name": "She Rides Shotgun",
-      "poster": "https://images.metahub.space/poster/medium/tt27986457/img",
-      "background": "https://images.metahub.space/background/medium/tt27986457/img",
-      "logo": "https://images.metahub.space/logo/medium/tt27986457/img",
       "posterShape": "poster",
       "releaseInfo": "2025",
       "genres": [
@@ -10122,19 +10070,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt1321510/img",
       "posterShape": "poster",
       "releaseInfo": "2021",
-      "genres": [
-        "Musicals"
-      ]
-    },
-    {
-      "id": "tt0034862",
-      "type": "movie",
-      "name": "Holiday Inn",
-      "poster": "https://images.metahub.space/poster/medium/tt0034862/img",
-      "background": "https://images.metahub.space/background/medium/tt0034862/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0034862/img",
-      "posterShape": "poster",
-      "releaseInfo": "1942",
       "genres": [
         "Musicals"
       ]
